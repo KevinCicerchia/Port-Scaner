@@ -1,0 +1,5 @@
+----------------------------------
+sftp://104.21.59.58 ❌ No responde o requiere autenticación - 🔴 Puerto 22 cerrado
+https://104.21.59.58 ❌ No responde - 🟢 Puerto 443 abierto
+ftp://104.21.59.58 ❌ No responde - 🟢 Puerto 21 abierto
+http://104.21.59.58 ✅ Disponible - 🟢 Puerto 80 abierto
